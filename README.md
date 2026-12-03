@@ -6,6 +6,7 @@ This repository maintains the Packwiz index metadata and manifests for the SOG E
 - **Minecraft**: `1.21.1`
 - **Mod Loader**: `NeoForge 21.1.250`
 - **Format**: Packwiz 1.1.0
+- **Cobblemon stack**: Cobblemon `1.8.4`, Mega Showdown `1.4`, Kotlin for Forge `5.13.0`, AllTheMons x Mega Showdown `v5.0` (its Frigibax-line spawns, which Mega Showdown 1.3.2+ also adds, are disabled by `cobbleadditions`).
 
 ---
 

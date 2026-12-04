@@ -81,7 +81,7 @@ metafile = true
 
 [[files]]
 file = "mods/cobbleadditions.jar"
-hash = "49e62e05e5339d66e24cca866f317e9d8710c638ff32583901c0247c52de9b4a"
+hash = "e2e8094bf84880951b984e3bc1820e7117e96b4db252fe8c63f018cebb37b729"
 
 [[files]]
 file = "mods/cobblefurnies.pw.toml"

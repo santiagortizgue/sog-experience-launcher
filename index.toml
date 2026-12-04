@@ -150,7 +150,7 @@ metafile = true
 
 [[files]]
 file = "mods/euphoria-patches.pw.toml"
-hash = "33c427d4c2cd7b27156aef6c84affd23cb748e0fff5490f99335b059edddeba2"
+hash = "a245469cf91e7f3c8aec3b0f5ad3d79b1846ac0696543f892b426faea5f91cab"
 metafile = true
 
 [[files]]

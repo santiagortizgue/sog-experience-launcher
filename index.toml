@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/euphoria_patcher/settings.toml"
+hash = "c7ec7403f038db43c37a7c52cecd4d048a4027335117b0dba0b6f2b0adcae485"
+
+[[files]]
 file = "mods/3dskinlayers.pw.toml"
 hash = "2dc498bd8a43a8e02fc9d08fe5846ac17f6eabbecbf38ae39aa7b1f23fe100b0"
 metafile = true
@@ -146,7 +150,7 @@ metafile = true
 
 [[files]]
 file = "mods/euphoria-patches.pw.toml"
-hash = "a245469cf91e7f3c8aec3b0f5ad3d79b1846ac0696543f892b426faea5f91cab"
+hash = "33c427d4c2cd7b27156aef6c84affd23cb748e0fff5490f99335b059edddeba2"
 metafile = true
 
 [[files]]

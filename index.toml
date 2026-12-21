@@ -410,7 +410,7 @@ metafile = true
 
 [[files]]
 file = "mods/sogbetterview.jar"
-hash = "3827caa82c8b77c6cf271c27f84a1bfe051d845cd0d84ceef833be8cbc230f7d"
+hash = "9d47d2d1374dafb5588df334791073b1613b06b508bbe97b0d1cc8955461e2c6"
 
 [[files]]
 file = "mods/sophisticated-backpacks.pw.toml"
